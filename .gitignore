@@ -1,0 +1,51 @@
+# C++ / Qt gitignore
+# Build artifacts
+*.o
+*.obj
+*.a
+*.la
+*.lo
+*.so
+*.so.*
+*.lib
+*.dll
+*.dylib
+
+# Qt Creator / qmake / CMake
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+*.pro.user
+*.pro.user.*
+*.qbs.local
+*.moc
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*_qrc.cpp
+.qmake.stash
+
+# Qt Creator Temp/Cache
+*.autosave
+.shadow/
+build-*/
+
+# Executables (compiled binaries)
+/Exercici-1/Exercici-1
+/Exercici-2/Exercici-2
+/Exercici-4/Exercici-4
+/carlos.bernaus-Ex3/carlos.bernaus-Ex3
+/carlos.bernaus-Ex3 (1)/carlos.bernaus-Ex3 (1)
+/carlos.bernaus-Ex3 (1)/untitled
+untitled
+MiPrograma
+Bloc1_Exemple
+Bloc2_Exemple
+Bloc3_Exemple
+
+# Tgz / Archives
+*.tgz
+*.tar.gz
+*.zip
